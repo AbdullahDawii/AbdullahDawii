@@ -7,7 +7,7 @@
   </a>
 
   <p>
-    <a href="https://www.linkedin.com/in/abdullah-dawii-2159661b1/" target="_blank">
+    <a href="https://www.linkedin.com/in/abdullah-dawy-2159661b1/" target="_blank">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
     <a href="https://abdullahdawii.github.io/portfolio/" target="_blank">
@@ -25,12 +25,12 @@
 
 > *"Reliability is not an accident; it's engineered."*
 
-As a **Mid-Level SRE**, I specialize in bridging the gap between development and operations. My focus is on creating **self-healing infrastructure**, optimizing **CI/CD pipelines**, and ensuring **99.9% uptime** through rigorous monitoring and automation.
+As a **DevOps & SRE Engineer**, I specialize in bridging the gap between development and operations. My focus is on creating **self-healing infrastructure**, optimizing **CI/CD pipelines**, and ensuring **99.9% uptime** through rigorous monitoring and automation.
 
-- 🔭 I’m currently optimizing **Kubernetes Autoscaling**.
+- 🔭 Running multi-environment Kubernetes platforms with **Helm, helmfile and GitOps**.
+- 📈 Right-sizing workloads with **VPA / Goldilocks** and tuning autoscaling.
 - 🌱 I’m deeply exploring **eBPF** for observability.
 - 👯 I’m looking to collaborate on **Open Source DevOps Tools**.
-- ⚡ **Fun fact:** I can fix a production outage faster than I can decide what to order for lunch.
 
 ---
 
@@ -38,19 +38,32 @@ As a **Mid-Level SRE**, I specialize in bridging the gap between development and
 
 <div align="center">
 
-| **Cloud & Infrastructure** | **Containerization & Orchestration** |
+| **Cloud & Infrastructure** | **Containers & Orchestration** |
 |:---:|:---:|
-| ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) | ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Helm](https://img.shields.io/badge/HELM-0F1689?style=for-the-badge&logo=helm&logoColor=white) |
+| ![Azure](https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white) |
 
 | **IaC & Automation** | **CI/CD & GitOps** |
 |:---:|:---:|
-| ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white) | ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![CircleCI](https://img.shields.io/badge/circle%20ci-%23161616.svg?style=for-the-badge&logo=circleci&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) |
+| ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) | ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) |
 
-| **Observability** | **Languages & Scripting** |
+| **Observability** | **Security & Platform** |
 |:---:|:---:|
-| ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Bash](https://img.shields.io/badge/gnu-bash-black.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) |
+| ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F2CC0C?style=for-the-badge&logo=grafana&logoColor=black) | ![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black) ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white) ![APISIX](https://img.shields.io/badge/APISIX-E8433E?style=for-the-badge&logo=apache&logoColor=white) |
 
 </div>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | What it shows |
+|---|---|
+| [Hivebox](https://github.com/AbdullahDawii/Hivebox) | End-to-end DevOps project: Python API, Docker, Kubernetes, tests |
+| [portfolio](https://github.com/AbdullahDawii/portfolio) | Static site with CI quality gate (HTML validate, link check, Lighthouse) and Pages deploy |
+| [k8s-ha-cluster-crio](https://github.com/AbdullahDawii/k8s-ha-cluster-crio) | HA Kubernetes (3 masters, 2 workers) with kubeadm and CRI-O |
+| [VPROFILE-PROJECT](https://github.com/AbdullahDawii/VPROFILE-PROJECT) | Multi-tier Java stack on Vagrant VMs with automated provisioning |
+| [MLOps-Engineer-AI-Infrastructure](https://github.com/AbdullahDawii/MLOps-Engineer-AI-Infrastructure) | ML model tracked with MLflow and served in Docker |
+| [infra-monitoring-nagios](https://github.com/AbdullahDawii/infra-monitoring-nagios) | Nagios + NRPE monitoring for multiple Linux hosts |
 
 ---
 
@@ -63,11 +76,6 @@ As a **Mid-Level SRE**, I specialize in bridging the gap between development and
     width="100%"
   />
 </div>
-
----
----
-
----
 
 ---
 
