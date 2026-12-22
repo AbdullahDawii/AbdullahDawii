@@ -13,7 +13,7 @@ jobs:
       contents: write # هام جداً: للسماح بالدفع (Push) إلى المستودع
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       
       # 1. توليد ملف SVG 
       - name: generate github-contribution-grid-snake.svg
